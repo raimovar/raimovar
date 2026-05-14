@@ -1,0 +1,15 @@
+*.log
+*.tmp
+*.swp
+*.swo
+*.pyc
+__pycache__/
+venv/
+.env
+.git/
+.idea/
+.vscode/
+*.lock
+node_modules/
+build/
+dist/
